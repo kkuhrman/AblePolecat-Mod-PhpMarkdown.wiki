@@ -3,7 +3,7 @@
 3. Clone this project in your ./usr/mods folder
 4. Add the following to ./etc/polecat/conf/libs.xml:
 `     <classLibrary id="php-markdown" name="php-markdown" type="LIB" use="1">
-       <fullPath>C:\wamp\www\polecat\private\usr\libs\php-markdown\Michelf</fullPath>
+       <fullPath>/path/to/usr/libs/php-markdown/Michelf</fullPath>
      </classLibrary>
 `
 5. Register the component:
